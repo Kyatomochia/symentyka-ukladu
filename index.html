@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="PL">
+    <head>
+        <meta charset="utf8">
+        <title>html section,header,main,nav</title>
+        <style>
+            #LOGO {
+                width: 30%;
+                background-color: gray;
+            }
+            #kontakt {
+                transform: scale(1);
+                transition: transform 0.4s;
+                cursor: pointer;
+            }
+            #kontakt:hover {
+                transform: scale(1.35);
+            }
+            #start {
+                transform: scale(1);
+                transition: transform 0.4s;
+                cursor: pointer;
+            }
+            #start:hover {
+                transform: scale(1.35);
+            }
+            nav {
+                width: 70%;
+                border: 1px solid black;
+                background-color: burlywood;
+                text-align: center;
+            }
+            header {
+                border: 1px solid black;
+                display: flex;
+            }
+            main {
+                border: 1px solid black;
+                height: 300px;
+                display: flex;
+            }
+            #slonko {
+                width: 70%;
+                background-color: bisque;
+                height: 300px;
+            }
+            aside {
+                width: 30%;
+                background-color: burlywood;
+                height: 300px;
+                border: 1px solid black;
+            }
+            footer {
+                background-color: gray;
+                height: 60px;
+                text-align: center;
+                border: 1px solid black;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <section id="LOGO">
+                <img src="LOGO.png">
+            </section>
+            <nav>
+                <ul>
+                    <li id="start"><a href="https://pl.wikipedia.org/wiki/II_wojna_%C5%9Bwiatowa">Start</a></li>
+                    <li id="kontakt"><a href="https://pl.wikipedia.org/wiki/Pomoc:Spis_tre%C5%9Bci">Kontakt</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <section id="slonko">
+                <h1>Historia 1939-1845 |Druga wojna światowa|</h1>
+                <p>Druga wojna światowa, trwająca od 1939 do 1945 roku,<br>
+                    była najkrwawszym konfliktem w historii ludzkości,<br>
+                    w którym uczestniczyły niemal wszystkie państwa świata.<br>
+                    Wojna rozpoczęła się 1 września 1939 r. agresją Niemiec na Polskę,<br>
+                    do której 17 września dołączył Związek Radziecki. Konflikt zakończył się 8 maja 1945 r.<br>
+                    kapitulacją Niemiec w Europie i 2 września 1945 r. kapitulacją Japonii na Pacyfiku.<br>
+                    Do głównych uczestników należały państwa Osi (Niemcy, Włochy, Japonia) oraz alianci (m.in. Wielka Brytania, Francja, ZSRR, Stany Zjednoczone).</p>
+            </section>
+                <aside>
+                    <h2>Przedmioty obowiązkowe:</h2>
+                    <ol>
+                        <li>Programowanie</li>
+                        <ul>
+                            <li>j.Angielski</li>
+                            <li>Fizyka/Informatyla</li>
+                            <li>j.Polski</li>
+                        </ul>
+                        <li>Informatyk</li>
+                        <ul>
+                            <li>Informatyka</li>
+                            <li>j.Angielski</li>
+                            <li>j.Polski</li>
+                        </ul>
+                    </ol>
+                </aside>
+        </main>
+        <footer><h4>Nr zdojcego 10</h4></footer>
+    </body>
+</html>
